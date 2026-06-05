@@ -1,0 +1,23 @@
+dag:
+  id: dag-teste-0610
+  description: 'Dag Teste 06/10'
+  schedule: '@daily'
+  tags: {  }
+  is_active: true
+  owners:
+    - anderson-o.santos@gestao.gov.br
+search:
+  sources:
+    - DOU
+    - QD
+  field: TUDO
+  is_exact_search: true
+  ignore_signature_match: true
+  force_rematch: true
+  dou_sections: {  }
+  terms:
+    - diárias
+report:
+  emails:
+    - anderson-o.santos@gestao.gov.br
+  attach_csv: true
